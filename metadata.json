@@ -1,0 +1,6 @@
+{
+  "name": "Imperiya Janglari 3D - Davlatlar Urushi",
+  "description": "3D dunyo xaritasida davlat boshqarish, hududlarni zabt etish, multiplayer janglar, do'kon va global reyting o'yini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
